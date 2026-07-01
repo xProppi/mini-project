@@ -1,0 +1,10 @@
+# Python 3.12
+torch
+torch-geometric
+rdflib
+numpy
+pandas
+networkx
+matplotlib
+scikit-learn
+ipykernel
