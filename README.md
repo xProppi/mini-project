@@ -54,3 +54,7 @@ Running the notebook downloads `aifb-hetero.zip` and saves three figures:
 - **Relation-type ablation** — re-trains the model with individual relations removed to measure their
   contribution; saves `ablation_results.png`.
 - **Interpretation** — markdown discussion of the fidelity and ablation results.
+
+## Report
+
+[Read the full report (PDF)](./mini_project_report.pdf)
